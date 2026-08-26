@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Revisão - Tecido Epitelial</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🧬 Revisão: Tecido Epitelial</h1>
+        <p>Estude, revise e teste seus conhecimentos!</p>
+    </header>
+
+    <nav>
+        <button onclick="irPara('resumo')">📚 Resumo</button>
+        <button onclick="irPara('flashcards')">🃏 Flashcards</button>
+        <button onclick="irPara('quiz')">📝 Quiz</button>
+    </nav>
+
+
+    <main>
+
+        <!-- RESUMO -->
+
+        <section id="resumo">
+
+            <h2>📚 Resumo</h2>
+
+            <div class="resumo">
+
+                <div class="card">
+                    <h3>O que é?</h3>
+
+                    <p>
+                        O tecido epitelial é formado por células muito
+                        próximas umas das outras e possui pouca matriz
+                        extracelular.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Funções</h3>
+
+                    <p>
+                        Suas principais funções são revestimento,
+                        proteção, absorção, secreção e percepção
+                        de estímulos.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Características</h3>
+
+                    <p>
+                        Possui células justapostas, pouca matriz
+                        extracelular e não possui vasos sanguíneos.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <h3>Nutrição</h3>
+
+                    <p>
+                        Recebe nutrientes por difusão a partir do
+                        tecido conjuntivo localizado abaixo dele.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <h3>Classificação quanto ao número de camadas</h3>
+
+            <ul>
+                <li>
+                    <strong>Simples:</strong>
+                    possui apenas uma camada de células.
+                </li>
+
+                <li>
+                    <strong>Estratificado:</strong>
+                    possui várias camadas de células.
+                </li>
+
+                <li>
+                    <strong>Pseudoestratificado:</strong>
+                    parece possuir várias camadas, mas todas as
+                    células estão apoiadas na membrana basal.
+                </li>
+            </ul>
+
+
+            <h3>Classificação quanto à forma das células</h3>
+
+            <ul>
+                <li>
+                    <strong>Pavimentoso:</strong>
+                    células achatadas.
+                </li>
+
+                <li>
+                    <strong>Cúbico:</strong>
+                    células aproximadamente cúbicas.
+                </li>
+
+                <li>
+                    <strong>Prismático:</strong>
+                    células mais altas do que largas.
+                </li>
+            </ul>
+
+
+            <h3>Epitélio glandular</h3>
+
+            <p>
+                O epitélio glandular é especializado na produção
+                e secreção de substâncias.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Exócrinas:</strong>
+                    liberam suas secreções por ductos.
+                </li>
+
+                <li>
+                    <strong>Endócrinas:</strong>
+                    liberam hormônios diretamente no sangue.
+                </li>
+
+                <li>
+                    <strong>Mistas:</strong>
+                    possuem funções endócrinas e exócrinas.
+                </li>
+            </ul>
+
+
+            <div class="dica">
+
+                💡 <strong>Dica:</strong>
+
+                O tecido epitelial está principalmente relacionado
+                a <strong>revestimento e proteção</strong>.
+                O epitélio glandular está relacionado à
+                <strong>secreção</strong>.
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FLASHCARDS -->
+
+        <section id="flashcards">
+
+            <h2>🃏 Flashcards</h2>
+
+            <p class="instrucao">
+                Clique nos cartões para revelar a resposta.
+            </p>
+
+
+            <div class="flashcards">
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            Qual é uma característica do tecido epitelial?
+                        </div>
+
+                        <div class="back">
+                            Possui células muito próximas umas das outras
+                            e pouca matriz extracelular.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            O tecido epitelial possui vasos sanguíneos?
+                        </div>
+
+                        <div class="back">
+                            Não. O tecido epitelial é avascular e recebe
+                            nutrientes por difusão.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            Quais são as principais funções do tecido epitelial?
+                        </div>
+
+                        <div class="back">
+                            Proteção, revestimento, absorção, secreção
+                            e percepção de estímulos.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            O que é um epitélio simples?
+                        </div>
+
+                        <div class="back">
+                            É aquele formado por apenas uma camada de células.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            Qual a diferença entre glândula endócrina e exócrina?
+                        </div>
+
+                        <div class="back">
+                            A endócrina libera secreções no sangue;
+                            a exócrina utiliza ductos.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flashcard" onclick="virar(this)">
+
+                    <div class="flash-inner">
+
+                        <div class="front">
+                            Quais são as formas básicas das células epiteliais?
+                        </div>
+
+                        <div class="back">
+                            Pavimentosa, cúbica e prismática.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- QUIZ -->
+
+        <section id="quiz">
+
+            <h2>📝 Quiz</h2>
+
+
+            <form id="quizForm">
+
+
+                <div class="question">
+
+                    <p>
+                        1. Qual característica é típica do tecido epitelial?
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q1" value="a">
+                        Grande quantidade de matriz extracelular
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="b">
+                        Células muito próximas umas das outras
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="c">
+                        Grande quantidade de vasos sanguíneos
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="d">
+                        Poucas células e muito espaço entre elas
+                    </label>
+
+                </div>
+
+
+
+                <div class="question">
+
+                    <p>
+                        2. Qual é uma função do tecido epitelial?
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q2" value="a">
+                        Contração muscular
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="b">
+                        Proteção
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="c">
+                        Produção de células sanguíneas
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="d">
+                        Armazenamento de cálcio
+                    </label>
+
+                </div>
+
+
+
+                <div class="question">
+
+                    <p>
+                        3. Um epitélio simples possui:
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q3" value="a">
+                        Uma camada de células
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="b">
+                        Duas camadas de células
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="c">
+                        Muitas camadas obrigatoriamente
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="d">
+                        Nenhuma camada celular
+                    </label>
+
+                </div>
+
+
+
+                <div class="question">
+
+                    <p>
+                        4. Como as glândulas endócrinas liberam suas secreções?
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q4" value="a">
+                        Por meio de ductos
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="b">
+                        Para o interior do intestino
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="c">
+                        Diretamente no sangue
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="d">
+                        Para o exterior do corpo obrigatoriamente
+                    </label>
+
+                </div>
+
+
+
+                <div class="question">
+
+                    <p>
+                        5. Qual alternativa apresenta formas de células epiteliais?
+                    </p>
+
+                    <label>
+                        <input type="radio" name="q5" value="a">
+                        Pavimentosa, cúbica e prismática
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="b">
+                        Esférica, triangular e estrelada
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="c">
+                        Longa, curta e circular
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="d">
+                        Nervosa, muscular e óssea
+                    </label>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="btn"
+                    onclick="corrigirQuiz()">
+
+                    Ver resultado
+
+                </button>
+
+            </form>
+
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>🧬 Site de revisão — Tecido Epitelial</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
